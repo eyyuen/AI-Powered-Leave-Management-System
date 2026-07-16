@@ -7,6 +7,12 @@ Claude extracts the details, routes requests to the correct manager, and handles
 ## Demo
 [Demo video link](https://youtu.be/NUB_nUSKYHw)
 
+## Live Demo
+- Application: https://leave-agent-streamlit.onrender.com
+- API: https://leave-agent-api.onrender.com
+
+> Note: Hosted on Render free tier. Services may take 30-60 seconds to wake up on first visit.
+
 ## Features
 
 - **Natural language input** - type "I want annual leave from 20 to 22 July" and Claude extracts all details automatically
